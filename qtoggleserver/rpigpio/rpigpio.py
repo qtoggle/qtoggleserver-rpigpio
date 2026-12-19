@@ -13,6 +13,8 @@ class RPiGPIO(core_ports.Port):
             "description": "Controls the port direction.",
             "type": "boolean",
             "modifiable": True,
+            "group": "Details",
+            "order": 280,
         },
         "pull": {
             "display_name": "Pull Mode",
@@ -24,6 +26,8 @@ class RPiGPIO(core_ports.Port):
                 {"value": "up", "display_name": "Pull-up"},
                 {"value": "down", "display_name": "Pull-down"},
             ],
+            "group": "Details",
+            "order": 285,
         },
     }
 
